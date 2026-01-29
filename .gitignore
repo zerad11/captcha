@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# Temporary files
+tmpclaude-*
+NUL
+*.tmp
+
+# Office temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Debug output
+debug_output/
+debug_images/
+debug_*.jpg
+debug_*.png
+
+# Test files (keep only main test files if needed)
+test/
+threePartCaptcha/
+androidEmulator/
+
+# Temporary images and screenshots
+error_screenshot.png
+captcha_screenshot.png
+marked_hands.jpg
+compare_pink_vs_image1.jpg
+all_hands_marked.jpg
+pink_silhouette.jpg
+expected_positions.jpg
+
+# Logs
+*.log
